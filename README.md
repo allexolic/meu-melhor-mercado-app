@@ -1,7 +1,7 @@
 # 🛒 Meu-melhor-mercado-app
 
-Aplicativo mobile do projeto **Meu Melhor Mercado**, desenvolvido em **Flutter**, que permite ao usuário cadastrar-se, autenticar-se 
-e visualizar mercados próximos com base em sua localização e lista de produtos.
+Aplicativo mobile do projeto **Meu Melhor Mercado**, desenvolvido em **Flutter**, que permite ao usuário cadastrar-se, autenticar-se, 
+criar uma lista de compras e comparar preços em mercados próximos com base em sua localização.
 
 ---
 
